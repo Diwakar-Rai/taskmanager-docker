@@ -46,12 +46,6 @@ docker-compose -f docker-compose.prod.yml up --build
 
 ---
 
-## 📸 Screenshots
-
-(Add later)
-
----
-
 ## 👨‍💻 Author
 
-Your Name
+Diwakar
