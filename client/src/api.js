@@ -1,0 +1,9 @@
+import axios from "axios";
+const API = axios.create({
+  baseURL: import.meta.env.VITE_API_URL,
+});
+
+export const getTasks = () => API.get("/api/tasks");
+export const createTask = (data) => API.post("/api/tasks", data);
+export const deleteTask = (id) => API.delete(`/api/tasks/${id}`);
+export const toggleTask = (id, data) => API.put(`/api/tasks/${id}`, data);
